@@ -1,0 +1,135 @@
+/* public/css/admin.css */
+
+body {
+    font-size: .875rem;
+    background-color: #f8f9fa; /* Light gray background for the content area */
+
+}
+
+/* --- Main Admin Layout --- */
+.admin-main-content {
+    padding-top: 60px; /* Space for the top navbar */
+}
+
+/* --- Colorful Sidebar --- */
+.sidebar {
+    background-color: #212529; /* Dark background for the sidebar */
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+     min-height: 100vh;
+}
+
+.sidebar .nav-link {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7); /* Light text color for links */
+    padding: 12px 20px;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent; /* Transparent border for alignment */
+}
+
+.sidebar .nav-link .bi {
+    margin-right: 12px;
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* --- Hover Effect --- */
+.sidebar .nav-link:hover {
+    background-color: #343a40;
+    color: #ffffff;
+    border-left-color: #0d6efd; /* Blue border on hover */
+}
+
+/* --- Active Link Styling --- */
+.sidebar .nav-link.active {
+    color: #ffffff; /* White text for active link */
+    background-color: #0d6efd; /* Blue background for active link */
+    border-left-color: #ffc107; /* Yellow border for active link */
+}
+
+.sidebar .nav-link.active .bi {
+    transform: scale(1.1); /* Slightly larger icon for active link */
+}
+
+/* --- Sidebar Heading --- */
+.sidebar-heading {
+    font-size: .75rem;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* --- Top Navbar --- */
+.navbar-brand {
+    background-color: #343a40; /* Slightly lighter dark for brand */
+}
+ .ck-editor__editable_inline {
+        min-height: 400px;
+    }
+
+    /* Custom styling for better editor appearance */
+    .ck.ck-editor {
+        max-width: 100%;
+    }
+
+    .ck.ck-editor__main > .ck-editor__editable {
+        background: #fff;
+        border: 1px solid #c4c4c4;
+        border-radius: 4px;
+    }
+
+    .ck.ck-editor__main > .ck-editor__editable:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    }
+
+    /* Toolbar styling */
+    .ck.ck-toolbar {
+        border: 1px solid #c4c4c4;
+        border-bottom: none;
+        border-radius: 4px 4px 0 0;
+    }
+
+    /* Content area styling */
+    .ck-content {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Image styling within editor */
+    .ck-content .image {
+        display: table;
+        clear: both;
+        text-align: center;
+        margin: 1em auto;
+    }
+
+    .ck-content .image img {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        min-width: 50px;
+    }
+
+    .ck-content .image-style-side {
+        float: right;
+        margin-left: var(--ck-image-style-spacing);
+        max-width: 50%;
+    }
+
+    .ck-content .image-style-align-left {
+        float: left;
+        margin-right: var(--ck-image-style-spacing);
+    }
+
+    .ck-content .image-style-align-center {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ck-content .image-style-align-right {
+        float: right;
+        margin-left: var(--ck-image-style-spacing);
+    }
